@@ -1,0 +1,6 @@
+{
+  "name": "AI Study Planner Pro",
+  "description": "Premium SaaS-level AI student productivity platform with smart task management, study analytics, motivational AI, gamification, and interactive calendar.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
